@@ -103,8 +103,7 @@
 	{#if lists.length}
 		<ul>
 			{#each lists as l (l.name)}
-				{@const active = sameOptions(l.text, text)}
-				<li class:active>
+				<li class={{ active: sameOptions(l.text, text) }}>
 					<span class="name">{l.name}</span>
 					<span class="count">{plural(m.count, parseOptions(l.text).length, locale)}</span>
 					<button

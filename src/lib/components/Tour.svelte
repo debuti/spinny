@@ -46,7 +46,7 @@
 	<img src={asset('/favicon.svg')} alt="" width="96" height="96" />
 	<div aria-live="polite">
 		{#each m.steps as s, i (i)}
-			<div class="step" class:on={i === step}>
+			<div class={['step', { on: i === step }]}>
 				<h2>{s.title}</h2>
 				<p>{s.text}</p>
 			</div>

@@ -10,6 +10,8 @@
   so v0.3.0 was checked only with unit tests, svelte-check and the build. Add Playwright e2e.
 - Once AdSense starts serving on apps.nubuza.com/spinny, check in a real browser that the ad, Google's
   consent message and the "Privacy and cookies" footer link work with the CSP.
+- Move to SvelteKit 3 (with adapter-static 4, vite-plugin-svelte 7 and Vite 8): `npm audit` flags Kit 2,
+  with no fix in 2.x. The site is fully prerendered, with no server, forms or remote functions.
 
 ## Excepciones acordadas
 
@@ -19,6 +21,8 @@
 
 ## Hecho
 
+- 2026-12-29: Maintenance release: dependencies updated to their latest patch and minor versions, and
+  deprecated Svelte syntax replaced. v0.3.2.
 - 2026-11-13: Privacy and terms link to nubuza's umbrella pages (nubuza.com/privacy/, /terms/,
   /es/ in Spanish); ads paragraph adds adssettings.google.com. v0.3.1.
 - 2026-11-13: Saved lists (save, load, overwrite, delete; up to 50, on the device) and the example
